@@ -1,0 +1,264 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2487.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="sv"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1">&lt;title&gt;CMS Jämförelse – Alvar Weckström&lt;/title&gt;</p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Segoe UI',sans-serif;color:#1a1a2e;background:#f8f9fa}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>nav{background:#1a1a2e;padding:0 60px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;box-shadow:0 2px 20px rgba(0,0,0,.3)}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.logo{color:#e94560;font-size:1.5rem;font-weight:800;padding:20px 0}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.nav-links{display:flex;list-style:none}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.nav-links&gt;li&gt;a,.nav-links&gt;li&gt;span{color:#fff;text-decoration:none;display:block;padding:22px 20px;font-size:.95rem;font-weight:500;cursor:pointer;transition:.2s}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.nav-links&gt;li&gt;a:hover,.nav-links&gt;li&gt;span:hover{color:#e94560;background:rgba(255,255,255,.05)}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.nav-links&gt;li{position:relative}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dropdown{display:none;position:absolute;top:100%;left:0;background:#16213e;min-width:160px;border-top:3px solid #e94560;box-shadow:0 8px 30px rgba(0,0,0,.4)}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dropdown a{color:#ccc;text-decoration:none;display:block;padding:14px 20px;font-size:.9rem;transition:.2s}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dropdown a:hover{color:#fff;background:#e94560}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.nav-links&gt;li:hover .dropdown{display:block}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.page{display:none}.page.active{display:block}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero{background:linear-gradient(135deg,#1a1a2e,#16213e,#0f3460);color:white;padding:100px 60px;text-align:center}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero h1{font-size:3rem;font-weight:800;margin-bottom:20px;line-height:1.2}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero h1 span{color:#e94560}.hero p{font-size:1.2rem;color:#aaa;max-width:700px;margin:0 auto;line-height:1.8}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.section{padding:80px 60px;max-width:1100px;margin:0 auto}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.section h2{font-size:2rem;margin-bottom:40px;position:relative;padding-bottom:15px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.section h2::after{content:'';position:absolute;bottom:0;left:0;width:60px;height:4px;background:#e94560;border-radius:2px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.tips-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.tip-card{background:white;border-radius:16px;padding:35px 30px;box-shadow:0 4px 20px rgba(0,0,0,.08);border-top:4px solid #e94560;transition:.2s}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.tip-card:hover{transform:translateY(-5px);box-shadow:0 12px 35px rgba(0,0,0,.15)}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.tip-card .icon{font-size:2.5rem;margin-bottom:15px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.tip-card h3{font-size:1.1rem;margin-bottom:12px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.tip-card p{color:#666;font-size:.92rem;line-height:1.7}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.comparison-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cms-card{background:white;border-radius:20px;overflow:hidden;box-shadow:0 6px 30px rgba(0,0,0,.1);transition:.3s;cursor:pointer}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cms-card:hover{transform:translateY(-8px);box-shadow:0 20px 50px rgba(0,0,0,.18)}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cms-card-header{padding:40px 30px;display:flex;flex-direction:column;align-items:center;gap:15px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cms-card-header.wp{background:linear-gradient(135deg,#21759b,#0073aa)}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cms-card-header.shopify{background:linear-gradient(135deg,#96bf48,#5a8a00)}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cms-card-header.wix{background:linear-gradient(135deg,#0057e3,#003a9b)}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cms-logo{width:80px;height:80px;border-radius:16px;background:white;display:flex;align-items:center;justify-content:center;font-size:2.5rem;font-weight:900}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cms-logo.wp{color:#21759b}.cms-logo.sh{color:#96bf48}.cms-logo.wx{color:#0057e3}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cms-card-header h3{color:white;font-size:1.4rem;font-weight:700}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cms-card-header p{color:rgba(255,255,255,.85);font-size:.88rem;text-align:center;line-height:1.5}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cms-card-body{padding:30px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.rating-row{display:flex;justify-content:space-between;margin-bottom:18px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.rating-item{text-align:center;flex:1}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.rating-item .label{font-size:.75rem;color:#888;margin-bottom:5px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.stars{color:#f4a800;font-size:1rem}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.view-btn{display:block;text-align:center;background:#1a1a2e;color:white;padding:12px;border-radius:10px;font-weight:600;font-size:.9rem;margin-top:15px;transition:.2s;cursor:pointer}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.view-btn:hover{background:#e94560}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cms-detail-hero{padding:70px 60px;color:white}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cms-detail-hero.wp{background:linear-gradient(135deg,#21759b,#0073aa)}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cms-detail-hero.shopify{background:linear-gradient(135deg,#96bf48,#5a8a00)}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cms-detail-hero.wix{background:linear-gradient(135deg,#0057e3,#003a9b)}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cms-detail-hero h1{font-size:2.8rem;font-weight:800}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cms-detail-hero p{font-size:1.15rem;opacity:.9;max-width:600px;margin-top:15px;line-height:1.7}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.detail-section{padding:60px;max-width:1100px;margin:0 auto}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.pros-cons{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-bottom:40px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.pros,.cons{background:white;border-radius:16px;padding:30px;box-shadow:0 4px 20px rgba(0,0,0,.08)}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.pros h3{color:#2ecc71;margin-bottom:15px}.cons h3{color:#e74c3c;margin-bottom:15px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.pros ul,.cons ul{list-style:none}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.pros li,.cons li{padding:8px 0;border-bottom:1px solid #f0f0f0;font-size:.95rem;color:#444;line-height:1.5}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.pros li::before{content:'✓ ';color:#2ecc71;font-weight:bold}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cons li::before{content:'✗ ';color:#e74c3c;font-weight:bold}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.recommendation{background:linear-gradient(135deg,#1a1a2e,#16213e);color:white;border-radius:20px;padding:40px;margin-bottom:40px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.recommendation h3{font-size:1.3rem;margin-bottom:15px;color:#e94560}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.recommendation p{line-height:1.8;font-size:1rem;opacity:.9}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.rec-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.rec-tag{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#fff;padding:6px 15px;border-radius:50px;font-size:.85rem}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.contact-hero{background:linear-gradient(135deg,#1a1a2e,#0f3460);color:white;padding:100px 60px;text-align:center}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.contact-hero h1{font-size:2.8rem;font-weight:800;margin-bottom:15px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.contact-hero p{color:#aaa;font-size:1.1rem}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.contact-content{max-width:600px;margin:60px auto;padding:0 60px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.contact-card{background:white;border-radius:24px;padding:60px;box-shadow:0 10px 40px rgba(0,0,0,.1);display:flex;flex-direction:column;align-items:center;gap:20px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.avatar{width:120px;height:120px;border-radius:50%;background:linear-gradient(135deg,#e94560,#0f3460);display:flex;align-items:center;justify-content:center;font-size:2.5rem;color:white;font-weight:800}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.contact-name{font-size:2rem;font-weight:800}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.contact-info{display:flex;flex-direction:column;gap:15px;width:100%}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.contact-item{display:flex;align-items:center;gap:15px;padding:18px 25px;background:#f8f9fa;border-radius:12px;text-decoration:none;color:#333;transition:.2s}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.contact-item:hover{background:#e94560;color:white;transform:translateX(5px)}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>footer{background:#1a1a2e;color:#666;text-align:center;padding:30px;font-size:.85rem;margin-top:80px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>footer span{color:#e94560}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>@media(max-width:768px){.hero h1{font-size:2rem}.section{padding:50px 20px}.comparison-grid{grid-template-columns:1fr}.pros-cons{grid-template-columns:1fr}nav{padding:0 20px}.hero,.cms-detail-hero,.contact-hero{padding:60px 20px}.detail-section{padding:40px 20px}.contact-content{padding:0 20px}}</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1">&lt;nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="logo"&gt;CMS&lt;span style="color:white"&gt;Guide&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;ul class="nav-links"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;li&gt;&lt;a href="#" onclick="showPage('home');return false;"&gt;Hem&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span onclick="showPage('cms-overview')"&gt;3 CMS ▾&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="dropdown"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#" onclick="showPage('wordpress');return false;"&gt;WordPress&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#" onclick="showPage('shopify');return false;"&gt;Shopify&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#" onclick="showPage('wix');return false;"&gt;Wix&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;li&gt;&lt;a href="#" onclick="showPage('contact');return false;"&gt;Kontakt&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/ul&gt;</p>
+<p class="p1">&lt;/nav&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="home" class="page active"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="hero"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;Bygga en hemsida?&lt;br&gt;&lt;span&gt;Börja rätt från start.&lt;/span&gt;&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Att skapa en hemsida är ett viktigt beslut. Här är de viktigaste sakerna du bör tänka på innan du sätter igång.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;Viktiga punkter att tänka på&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="tips-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="tip-card"&gt;&lt;div class="icon"&gt;🎯&lt;/div&gt;&lt;h3&gt;Syfte &amp; Mål&lt;/h3&gt;&lt;p&gt;Definiera klart vad din hemsida ska uppnå. Är det en blogg, webshop, portfolio eller företagssida? Syftet avgör allt från design till plattformsval.&lt;/p&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="tip-card"&gt;&lt;div class="icon"&gt;👥&lt;/div&gt;&lt;h3&gt;Målgrupp&lt;/h3&gt;&lt;p&gt;Vem besöker din sida? Förstå din målgrupps behov och förväntningar. En sida för ungdomar ser annorlunda ut än en för seniorer.&lt;/p&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="tip-card"&gt;&lt;div class="icon"&gt;💻&lt;/div&gt;&lt;h3&gt;Val av CMS&lt;/h3&gt;&lt;p&gt;Välj ett verktyg som matchar din tekniska nivå och dina behov. WordPress, Shopify och Wix erbjuder alla olika styrkor.&lt;/p&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="tip-card"&gt;&lt;div class="icon"&gt;📱&lt;/div&gt;&lt;h3&gt;Mobilanpassning&lt;/h3&gt;&lt;p&gt;Över 60% av trafiken kommer från mobiler. Din sida måste fungera felfritt på alla skärmstorlekar – responsiv design är ett krav.&lt;/p&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="tip-card"&gt;&lt;div class="icon"&gt;🔍&lt;/div&gt;&lt;h3&gt;SEO &amp; Synlighet&lt;/h3&gt;&lt;p&gt;En hemsida ingen hittar är värdelös. Tänk på sökmotoroptimering från dag ett: rätt sökord, snabb laddning och bra struktur.&lt;/p&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="tip-card"&gt;&lt;div class="icon"&gt;🔒&lt;/div&gt;&lt;h3&gt;Säkerhet &amp; GDPR&lt;/h3&gt;&lt;p&gt;SSL-certifikat, säkerhetskopior och GDPR-efterlevnad är inte valfria – de är krav. Skydda dina besökares personliga data.&lt;/p&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="tip-card"&gt;&lt;div class="icon"&gt;⚡&lt;/div&gt;&lt;h3&gt;Laddningstid&lt;/h3&gt;&lt;p&gt;Varje extra sekund laddningstid kostar besökare. Optimera bilder, välj bra webbhotell och undvik onödiga plugins.&lt;/p&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="tip-card"&gt;&lt;div class="icon"&gt;💰&lt;/div&gt;&lt;h3&gt;Budget &amp; Kostnader&lt;/h3&gt;&lt;p&gt;Räkna med domän, webbhotell, teman och plugins. Sätt en realistisk budget och håll dig till den redan från start.&lt;/p&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="tip-card"&gt;&lt;div class="icon"&gt;✍️&lt;/div&gt;&lt;h3&gt;Innehållsstrategi&lt;/h3&gt;&lt;p&gt;Bra innehåll är hjärtat av varje hemsida. Planera vad du ska publicera, hur ofta och i vilket format.&lt;/p&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="cms-overview" class="page"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="hero"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;Jämförelse av &lt;span&gt;3 CMS&lt;/span&gt;&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Vi har jämfört tre av de populäraste plattformarna. Klicka på logotyperna för att läsa mer.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="comparison-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cms-card" onclick="showPage('wordpress')"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="cms-card-header wp"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="cms-logo wp"&gt;W&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;WordPress&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;Världens mest använda CMS – extremt flexibelt med otaliga plugins och teman&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="cms-card-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="rating-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="rating-item"&gt;&lt;div class="label"&gt;Enkelhet&lt;/div&gt;&lt;div class="stars"&gt;★★★☆☆&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="rating-item"&gt;&lt;div class="label"&gt;Flexibilitet&lt;/div&gt;&lt;div class="stars"&gt;★★★★★&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="rating-item"&gt;&lt;div class="label"&gt;Pris&lt;/div&gt;&lt;div class="stars"&gt;★★★★☆&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="view-btn"&gt;Läs mer →&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cms-card" onclick="showPage('shopify')"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="cms-card-header shopify"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="cms-logo sh"&gt;S&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Shopify&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;Den ledande e-handelsplattformen – byggd för att sälja produkter online&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="cms-card-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="rating-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="rating-item"&gt;&lt;div class="label"&gt;Enkelhet&lt;/div&gt;&lt;div class="stars"&gt;★★★★☆&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="rating-item"&gt;&lt;div class="label"&gt;E-handel&lt;/div&gt;&lt;div class="stars"&gt;★★★★★&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="rating-item"&gt;&lt;div class="label"&gt;Pris&lt;/div&gt;&lt;div class="stars"&gt;★★★☆☆&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="view-btn"&gt;Läs mer →&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cms-card" onclick="showPage('wix')"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="cms-card-header wix"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="cms-logo wx"&gt;✦&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Wix&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;Enklast att komma igång med – drag-and-drop för alla nivåer&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="cms-card-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="rating-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="rating-item"&gt;&lt;div class="label"&gt;Enkelhet&lt;/div&gt;&lt;div class="stars"&gt;★★★★★&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="rating-item"&gt;&lt;div class="label"&gt;Flexibilitet&lt;/div&gt;&lt;div class="stars"&gt;★★★☆☆&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="rating-item"&gt;&lt;div class="label"&gt;Pris&lt;/div&gt;&lt;div class="stars"&gt;★★★★☆&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="view-btn"&gt;Läs mer →&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div style="margin-top:60px"&gt;&lt;h2&gt;Snabbjämförelse&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div style="overflow-x:auto;margin-top:30px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;table style="width:100%;border-collapse:collapse;background:white;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.08)"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;thead&gt;&lt;tr style="background:#1a1a2e;color:white"&gt;&lt;th style="padding:18px 25px;text-align:left"&gt;Kriterium&lt;/th&gt;&lt;th style="padding:18px 25px;text-align:center"&gt;WordPress&lt;/th&gt;&lt;th style="padding:18px 25px;text-align:center"&gt;Shopify&lt;/th&gt;&lt;th style="padding:18px 25px;text-align:center"&gt;Wix&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr style="border-bottom:1px solid #f0f0f0"&gt;&lt;td style="padding:15px 25px;font-weight:600"&gt;Startpris&lt;/td&gt;&lt;td style="padding:15px 25px;text-align:center;color:#555"&gt;Gratis + hosting&lt;/td&gt;&lt;td style="padding:15px 25px;text-align:center;color:#555"&gt;~29 USD/mån&lt;/td&gt;&lt;td style="padding:15px 25px;text-align:center;color:#555"&gt;Gratis / ~17 USD/mån&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr style="border-bottom:1px solid #f0f0f0;background:#fafafa"&gt;&lt;td style="padding:15px 25px;font-weight:600"&gt;Teknisk nivå&lt;/td&gt;&lt;td style="padding:15px 25px;text-align:center;color:#555"&gt;Medel–Hög&lt;/td&gt;&lt;td style="padding:15px 25px;text-align:center;color:#555"&gt;Låg–Medel&lt;/td&gt;&lt;td style="padding:15px 25px;text-align:center;color:#555"&gt;Låg&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr style="border-bottom:1px solid #f0f0f0"&gt;&lt;td style="padding:15px 25px;font-weight:600"&gt;E-handel&lt;/td&gt;&lt;td style="padding:15px 25px;text-align:center;color:#555"&gt;Via WooCommerce&lt;/td&gt;&lt;td style="padding:15px 25px;text-align:center;color:#555"&gt;Inbyggt &amp; kraftfullt&lt;/td&gt;&lt;td style="padding:15px 25px;text-align:center;color:#555"&gt;Grundläggande&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr style="border-bottom:1px solid #f0f0f0;background:#fafafa"&gt;&lt;td style="padding:15px 25px;font-weight:600"&gt;Plugins/Appar&lt;/td&gt;&lt;td style="padding:15px 25px;text-align:center;color:#555"&gt;60 000+&lt;/td&gt;&lt;td style="padding:15px 25px;text-align:center;color:#555"&gt;8 000+&lt;/td&gt;&lt;td style="padding:15px 25px;text-align:center;color:#555"&gt;300+&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td style="padding:15px 25px;font-weight:600"&gt;Bäst för&lt;/td&gt;&lt;td style="padding:15px 25px;text-align:center;color:#555"&gt;Bloggar &amp; företag&lt;/td&gt;&lt;td style="padding:15px 25px;text-align:center;color:#555"&gt;Webshoppar&lt;/td&gt;&lt;td style="padding:15px 25px;text-align:center;color:#555"&gt;Nybörjare&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="wordpress" class="page"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="cms-detail-hero wp"&gt;&lt;h1&gt;WordPress&lt;/h1&gt;&lt;p&gt;Världens dominerande CMS med över 43% av alla webbplatser. En öppen källkodsplattform med oöverträffad flexibilitet.&lt;/p&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="detail-section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="pros-cons"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="pros"&gt;&lt;h3&gt;✅ Fördelar&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Öppen källkod – helt gratis&lt;/li&gt;&lt;li&gt;Extremt flexibelt och skalbart&lt;/li&gt;&lt;li&gt;60 000+ plugins tillgängliga&lt;/li&gt;&lt;li&gt;Enormt community och resurser&lt;/li&gt;&lt;li&gt;Utmärkt SEO-möjligheter&lt;/li&gt;&lt;li&gt;Full kontroll över din data&lt;/li&gt;&lt;li&gt;Stöd för flerspråkiga sajter&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cons"&gt;&lt;h3&gt;❌ Nackdelar&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Kräver teknisk kunskap&lt;/li&gt;&lt;li&gt;Webbhotell måste ordnas separat&lt;/li&gt;&lt;li&gt;Regelbundna uppdateringar krävs&lt;/li&gt;&lt;li&gt;Kan bli långsamt med många plugins&lt;/li&gt;&lt;li&gt;Säkerhet kräver aktivt arbete&lt;/li&gt;&lt;li&gt;Brantare inlärningskurva&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="recommendation"&gt;&lt;h3&gt;🎯 Rekommendation&lt;/h3&gt;&lt;p&gt;WordPress är det självklara valet för dig som vill ha full kontroll och maximal flexibilitet. Perfekt för bloggar, nyhetssajter, företagswebbplatser och komplexa projekt. Kräver mer engagemang men belönar med ett verktyg som kan växa med dina behov.&lt;/p&gt;&lt;div class="rec-tags"&gt;&lt;span class="rec-tag"&gt;📝 Bloggar&lt;/span&gt;&lt;span class="rec-tag"&gt;🏢 Företagssajter&lt;/span&gt;&lt;span class="rec-tag"&gt;📰 Nyhetsportaler&lt;/span&gt;&lt;span class="rec-tag"&gt;🛒 E-handel (WooCommerce)&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div style="text-align:center"&gt;&lt;a href="https://wordpress.org" target="_blank" style="display:inline-block;background:linear-gradient(135deg,#21759b,#0073aa);color:white;padding:15px 40px;border-radius:50px;text-decoration:none;font-weight:700;font-size:1rem"&gt;Besök WordPress.org ↗&lt;/a&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="shopify" class="page"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="cms-detail-hero shopify"&gt;&lt;h1&gt;Shopify&lt;/h1&gt;&lt;p&gt;Den ledande e-handelsplattformen – designad från grunden för att hjälpa dig sälja produkter online snabbt och enkelt.&lt;/p&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="detail-section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="pros-cons"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="pros"&gt;&lt;h3&gt;✅ Fördelar&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Enkel att sätta upp och använda&lt;/li&gt;&lt;li&gt;Inbyggda betalningslösningar&lt;/li&gt;&lt;li&gt;Kraftfulla e-handelsverktyg&lt;/li&gt;&lt;li&gt;Säkerhet och hosting ingår&lt;/li&gt;&lt;li&gt;Mobiloptimerad ur lådan&lt;/li&gt;&lt;li&gt;24/7 kundsupport&lt;/li&gt;&lt;li&gt;Bra integrationer (Amazon, Instagram m.fl.)&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cons"&gt;&lt;h3&gt;❌ Nackdelar&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Månadsavgifter kan bli höga&lt;/li&gt;&lt;li&gt;Transaktionsavgifter kan tillkomma&lt;/li&gt;&lt;li&gt;Begränsat för icke-e-handel&lt;/li&gt;&lt;li&gt;Anpassningar kräver Liquid-kod&lt;/li&gt;&lt;li&gt;Kostnaderna skalas med butikens storlek&lt;/li&gt;&lt;li&gt;Begränsad bloggfunktionalitet&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="recommendation"&gt;&lt;h3&gt;🎯 Rekommendation&lt;/h3&gt;&lt;p&gt;Shopify är det överlägset bästa valet om du primärt vill sälja produkter online. Fungerar utmärkt för allt från enstaka handgjorda produkter till stora kataloger. Plattformen sköter det tekniska så att du kan fokusera på din affär.&lt;/p&gt;&lt;div class="rec-tags"&gt;&lt;span class="rec-tag"&gt;🛍️ Webshoppar&lt;/span&gt;&lt;span class="rec-tag"&gt;📦 Dropshipping&lt;/span&gt;&lt;span class="rec-tag"&gt;🎨 Handgjorda produkter&lt;/span&gt;&lt;span class="rec-tag"&gt;🌍 Internationell handel&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div style="text-align:center"&gt;&lt;a href="https://shopify.com" target="_blank" style="display:inline-block;background:linear-gradient(135deg,#96bf48,#5a8a00);color:white;padding:15px 40px;border-radius:50px;text-decoration:none;font-weight:700;font-size:1rem"&gt;Besök Shopify.com ↗&lt;/a&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="wix" class="page"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="cms-detail-hero wix"&gt;&lt;h1&gt;Wix&lt;/h1&gt;&lt;p&gt;Den mest nybörjarvänliga plattformen – med drag-and-drop-byggaren kan vem som helst skapa en vacker hemsida utan kod.&lt;/p&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="detail-section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="pros-cons"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="pros"&gt;&lt;h3&gt;✅ Fördelar&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Extremt enkel – ingen kod krävs&lt;/li&gt;&lt;li&gt;Hundratals professionella mallar&lt;/li&gt;&lt;li&gt;Gratis grundplan tillgänglig&lt;/li&gt;&lt;li&gt;AI-assistent hjälper dig designa&lt;/li&gt;&lt;li&gt;Allt-i-ett: hosting, domän, SSL ingår&lt;/li&gt;&lt;li&gt;Bra för snabba prototyper&lt;/li&gt;&lt;li&gt;Inbyggt mediabibliotek&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cons"&gt;&lt;h3&gt;❌ Nackdelar&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Kan inte byta mall efter publicering&lt;/li&gt;&lt;li&gt;Begränsad flexibilitet för avancerat&lt;/li&gt;&lt;li&gt;Gratis plan visar Wix-reklam&lt;/li&gt;&lt;li&gt;Begränsad SEO-kontroll&lt;/li&gt;&lt;li&gt;Inte skalbart för stora projekt&lt;/li&gt;&lt;li&gt;Svårt att migrera bort&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="recommendation"&gt;&lt;h3&gt;🎯 Rekommendation&lt;/h3&gt;&lt;p&gt;Wix är det perfekta valet för nybörjare, kreatörer och småföretagare som vill ha en snygg hemsida snabbt utan teknisk kunskap. Utmärkt för personliga sajter, lokala företag och kreatörer.&lt;/p&gt;&lt;div class="rec-tags"&gt;&lt;span class="rec-tag"&gt;👤 Personliga sajter&lt;/span&gt;&lt;span class="rec-tag"&gt;🎨 Kreatörer &amp; artister&lt;/span&gt;&lt;span class="rec-tag"&gt;🏥 Lokala företag&lt;/span&gt;&lt;span class="rec-tag"&gt;🍽️ Restauranger&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div style="text-align:center"&gt;&lt;a href="https://wix.com" target="_blank" style="display:inline-block;background:linear-gradient(135deg,#0057e3,#003a9b);color:white;padding:15px 40px;border-radius:50px;text-decoration:none;font-weight:700;font-size:1rem"&gt;Besök Wix.com ↗&lt;/a&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="contact" class="page"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="contact-hero"&gt;&lt;h1&gt;Kontakt&lt;/h1&gt;&lt;p&gt;Har du frågor om CMS-valet? Hör av dig!&lt;/p&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="contact-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="contact-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="avatar"&gt;AW&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="contact-name"&gt;Alvar Weckström&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="color:#888;font-size:.95rem;text-align:center;margin-top:-10px"&gt;Digital strateg &amp; Webbutvecklare&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="contact-info"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a class="contact-item" href="mailto:alvar.weckstrom@avestan.fi"&gt;&lt;span style="font-size:1.5rem"&gt;📧&lt;/span&gt;&lt;span&gt;alvar.weckstrom@avestan.fi&lt;/span&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a class="contact-item" href="tel:+358440604053"&gt;&lt;span style="font-size:1.5rem"&gt;📱&lt;/span&gt;&lt;span&gt;+358 44 060 4053&lt;/span&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;footer&gt;&lt;p&gt;© 2025 CMSGuide · Skapad av &lt;span&gt;Alvar Weckström&lt;/span&gt;&lt;/p&gt;&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1">function showPage(id){document.querySelectorAll('.page').forEach(p=&gt;p.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
